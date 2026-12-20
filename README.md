@@ -27,5 +27,5 @@ Hi there, I'm Satyam 👋<br><br>
 ![](https://github-contributor-stats.vercel.app/api?username=Ssatyamsingh2&limit=5&theme=onedark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ssatyamsingh2&icon=10&color=13)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=Ssatyamsingh2&icon=10&color=13)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
