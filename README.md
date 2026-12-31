@@ -17,15 +17,19 @@ Hi there, I'm Satyam 👋<br><br>
 ![](https://streak-stats.demolab.com/?user=Ssatyamsingh2&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ssatyamsingh2&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+<!-- Temporarily hidden while the image service is paused.
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Ssatyamsingh2&theme=buefy&no-frame=false&no-bg=false&margin-w=4)
+-->
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+<!-- Temporarily hidden while the image service is paused.
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Ssatyamsingh2&limit=5&theme=onedark&combine_all_yearly_contributions=true)
+-->
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ssatyamsingh2&icon=10&color=13)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=Ssatyamsingh2&icon=10&color=13)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
